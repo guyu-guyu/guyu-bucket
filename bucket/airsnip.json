@@ -1,0 +1,34 @@
+{
+    "version": "1.0.0",
+    "description": "轻量 Windows 截图标注工具 — 支持截图、标注、长截图、贴图和多格式保存",
+    "homepage": "https://github.com/bd-dxg/airsnip",
+    "license": "GPL-3.0-only",
+    "notes": [
+        "便携式单文件应用，安装后可直接运行 airsnip",
+        "仅支持 Windows 10 及以上的 64 位系统",
+        "首次运行可能触发 Windows SmartScreen，选择“更多信息”→“仍要运行”即可"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bd-dxg/airsnip/releases/download/v1.0.0/airsnip-v1.0.0-win-x64.zip",
+            "hash": "85b818537bc0f4ed1f5b031ef7095c4d8f7fc799023003d79ef409d4f1523500"
+        }
+    },
+    "bin": "airsnip.exe",
+    "shortcuts": [
+        [
+            "airsnip.exe",
+            "AirSnip"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/bd-dxg/airsnip"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/bd-dxg/airsnip/releases/download/v$version/airsnip-v$version-win-x64.zip"
+            }
+        }
+    }
+}
