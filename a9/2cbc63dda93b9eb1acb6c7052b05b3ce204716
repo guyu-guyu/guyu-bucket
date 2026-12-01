@@ -1,0 +1,21 @@
+bucket/airsnip.json
+  s_0bf88ba3c15412::t_99422de0351b2b 1-34
+README.md
+  s_0bf88ba3c15412::t_85579fb85363b5 27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a92cbc63dda93b9eb1acb6c7052b05b3ce204716",
+  "prompts": {},
+  "sessions": {
+    "s_0bf88ba3c15412": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "192b0b3d-11b3-4270-ac63-66a411634389",
+        "model": "auto-smart"
+      },
+      "human_author": "leijieliu <leijieliu@tencent.com>"
+    }
+  }
+}
