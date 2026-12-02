@@ -38,6 +38,7 @@ README.md     # 本文件
 | [pulse](https://github.com/jimmgreen/pulse) | 现代 Windows 文件管理器 — 多窗格工作区、索引与拼音搜索、丰富预览、标签和批量重命名 | 1.0.62 |
 | [schedulecenter](https://github.com/guyu-guyu/scheduleCenter) | Windows 定时任务管理中心 — WPF GUI + CLI 双模式，管理 Windows 任务计划程序 | 0.1.1 |
 | [solidcraft](https://solidcraft.io) | 开源参数化 3D CAD 应用 — 纯 Rust 编写，草图与约束、参数化特征时间轴、装配与钣金，含桌面端、浏览器端和无头 CLI/MCP 服务器 | 0.53.0 |
+| [tagstudio](https://docs.tagstud.io/) | 以用户为中心的照片和文件管理工具 — 基于标签和字段组织文件，类似 Obsidian vault 的库概念，支持丰富预览与跨平台 | 9.6.4 |
 | [ztools](https://github.com/ZToolsCenter/ZTools) | 开源应用启动器与插件平台 — uTools 的开源实现，拼音/正则快速搜索、插件市场、剪贴板历史、超级面板与主题定制 | 3.3.0 |
 <!-- APPS_TABLE_END -->
 
