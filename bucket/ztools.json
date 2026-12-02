@@ -5,7 +5,7 @@
     "license": "MIT",
     "notes": [
         "默认快捷键：Alt+Z 唤出主面板",
-        "安装器为 NSIS（electron-builder），Scoop 自动处理静默安装",
+        "NSIS 安装器（electron-builder 构建），静默装到 Scoop 的 app 目录",
         "官方站点 https://z-tools.top（服务端已从旧地址迁移过来）"
     ],
     "architecture": {
@@ -13,6 +13,16 @@
             "url": "https://github.com/ZToolsCenter/ZTools/releases/download/v3.3.0/ZTools-3.3.0-win-x64-setup.exe",
             "hash": "a594e82e5bd4602652e785538da534f99c79839f67a71c3c1d375d5167149e85"
         }
+    },
+    "installer": {
+        "args": [
+            "/S",
+            "/D=$dir"
+        ]
+    },
+    "uninstaller": {
+        "file": "Uninstall ZTools.exe",
+        "args": "/S"
     },
     "bin": "ZTools.exe",
     "shortcuts": [
