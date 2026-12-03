@@ -1,0 +1,29 @@
+README.md
+  s_0bf88ba3c15412::t_6ead79438f5a41 40
+  s_0bf88ba3c15412::t_1535e6fab901a6 45
+  s_0bf88ba3c15412::t_f64121fa562092 36
+bucket/rustyfiles.json
+  s_0bf88ba3c15412::t_220bf03af1c0ac 1-43
+.agents/skills/add-bucket-app/SKILL.md
+  s_0bf88ba3c15412::t_d5619dfc33c461 1-70
+bucket/esearch.json
+  s_0bf88ba3c15412::t_169982d8e95eb8 1-41
+bucket/snowshot.json
+  s_0bf88ba3c15412::t_8bd8a0ed3e11fe 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "13968aca44c7a8598ea754af6f3109b6ec83e350",
+  "prompts": {},
+  "sessions": {
+    "s_0bf88ba3c15412": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "192b0b3d-11b3-4270-ac63-66a411634389",
+        "model": "auto-smart"
+      },
+      "human_author": "leijieliu <leijieliu@tencent.com>"
+    }
+  }
+}
