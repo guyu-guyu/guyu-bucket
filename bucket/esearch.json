@@ -1,0 +1,41 @@
+{
+    "version": "15.8.0",
+    "description": "截屏、OCR、搜索、翻译、贴图、滚动截屏和录屏工具",
+    "homepage": "https://github.com/xushengfeng/eSearch",
+    "license": "GPL-3.0-only",
+    "notes": [
+        "便携版，安装后运行 e-search",
+        "需要 Windows 10 及以上",
+        "首次运行可能提示安装截屏依赖库，按提示从微软官网下载即可"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/xushengfeng/eSearch/releases/download/15.8.0/eSearch-15.8.0-win32-x64.zip",
+            "hash": "9d5d16d90cfa54009bed019a4b6d1cf4792989eedb1f82e8525764a7bdb20ec5"
+        },
+        "arm64": {
+            "url": "https://github.com/xushengfeng/eSearch/releases/download/15.8.0/eSearch-15.8.0-win32-arm64.zip",
+            "hash": "7b9b5bafb9710d3484caf0ce4c14faa19bb1dbfa65a94cad0f0c525f8629fb12"
+        }
+    },
+    "bin": "e-search.exe",
+    "shortcuts": [
+        [
+            "e-search.exe",
+            "eSearch"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/xushengfeng/eSearch"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/xushengfeng/eSearch/releases/download/$version/eSearch-$version-win32-x64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/xushengfeng/eSearch/releases/download/$version/eSearch-$version-win32-arm64.zip"
+            }
+        }
+    }
+}

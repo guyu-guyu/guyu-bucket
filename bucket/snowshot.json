@@ -1,0 +1,53 @@
+{
+    "version": "1.7.0",
+    "description": "截图、标注、贴图、文字识别和屏幕录屏工具",
+    "homepage": "https://snowshot.top",
+    "license": "GPL-3.0-or-later",
+    "notes": [
+        "便携版已包含默认识别文字组件，安装后运行 snowshot",
+        "升级或卸载前先退出 Snow Shot，并结束正在进行的录屏",
+        "请使用 scoop update snowshot 更新；使用软件内置更新会让 Scoop 记录的版本和实际文件不一致",
+        "设置和历史保存在 bin\\portable，普通卸载会保留"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/mg-chao/snow-shot/releases/download/v1.7.0_snow-shot/snow-shot-1.7.0-windows-x64-portable.zip",
+            "hash": "69448da27077dc68ad48e5c95527c2d861d289c4fb42cfd8351970e6fce50f65"
+        },
+        "arm64": {
+            "url": "https://github.com/mg-chao/snow-shot/releases/download/v1.7.0_snow-shot/snow-shot-1.7.0-windows-arm64-portable.zip",
+            "hash": "72e1f126d05f22e994588a54203c9118ff4dd617986ca5482a19f61fd0e0b8ca"
+        }
+    },
+    "bin": [
+        [
+            "bin\\snow_shot.exe",
+            "snowshot"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "bin\\snow_shot.exe",
+            "Snow Shot"
+        ]
+    ],
+    "persist": "bin\\portable",
+    "checkver": {
+        "github": "https://api.github.com/repos/mg-chao/snow-shot/releases",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "\"v?(\\d+(?:\\.\\d+)+)_snow-shot\""
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/mg-chao/snow-shot/releases/download/v$version_snow-shot/snow-shot-$version-windows-x64-portable.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/mg-chao/snow-shot/releases/download/v$version_snow-shot/snow-shot-$version-windows-arm64-portable.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
