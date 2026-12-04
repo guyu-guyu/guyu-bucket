@@ -35,10 +35,10 @@ README.md     # 本文件
 | [epicgameslauncher](https://store.epicgames.com/download) | Epic Games 官方游戏启动器（v2 预览版）— 购买、下载和启动 Epic 游戏与虚幻引擎资源 | 0.127.0 |
 | [esearch](https://github.com/xushengfeng/eSearch) | 截屏、OCR、搜索、翻译、贴图、滚动截屏和录屏工具 | 15.8.0 |
 | [materializr](https://materializr.com) | 开源参数化 3D CAD — 约束草图、实体建模、螺纹、SVG 与文字雕刻，导出 STL/STEP 等格式，含桌面端与移动端 | 1.8.0 |
-| [msime](https://msime.app) | 水杉输入法 Windows 版 — TSF 输入法核心、服务、GUI 与设置页（内测） | 0.14.1 |
+| [msime](https://msime.app) | 水杉输入法 Windows 版 — TSF 输入法核心、服务、GUI 与设置页（内测） | 0.15.0 |
 | [pulse](https://github.com/jimmgreen/pulse) | 现代 Windows 文件管理器 — 多窗格工作区、索引与拼音搜索、丰富预览、标签和批量重命名 | 1.0.62 |
-| [rustyfiles](https://rustyfiles.com) | 用 Rust 编写的 Windows 文件管理器 — 标签页、双栏、压缩包当文件夹打开、空格预览 | 1.0.8 |
-| [snowshot](https://snowshot.top) | 截图、标注、贴图、文字识别和屏幕录屏工具 | 1.7.3 |
+| [rustyfiles](https://rustyfiles.com) | 用 Rust 编写的 Windows 文件管理器 — 标签页、双栏、压缩包当文件夹打开、空格预览 | 1.0.9 |
+| [snowshot](https://snowshot.top) | 截图、标注、贴图、文字识别和屏幕录屏工具 | 1.7.4 |
 | [solidcraft](https://solidcraft.io) | 开源参数化 3D CAD 应用 — 纯 Rust 编写，草图与约束、参数化特征时间轴、装配与钣金，含桌面端、浏览器端和无头 CLI/MCP 服务器 | 0.54.1 |
 | [tagstudio](https://docs.tagstud.io/) | 以用户为中心的照片和文件管理工具 — 基于标签和字段组织文件，类似 Obsidian vault 的库概念，支持丰富预览与跨平台 | 9.6.4 |
 | [ztools](https://github.com/ZToolsCenter/ZTools) | 开源应用启动器与插件平台 — uTools 的开源实现，拼音/正则快速搜索、插件市场、剪贴板历史、超级面板与主题定制 | 3.3.0 |
