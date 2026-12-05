@@ -14,7 +14,7 @@ description: >-
 
 1. 确认 `bucket/` 中没有同名清单。
 2. 取最新稳定版，跳过 prerelease、beta 和 draft。记录 tag、许可证、系统要求和 Windows 资源。
-3. 选定安装包，下载后自行计算 SHA-256，并核对包内的可执行文件与配置目录。
+3. 选定安装包，用 GitHub asset 的 `digest` 字段做哈希，不下载安装包实测。核对包内的可执行文件与配置目录时只解析元数据（如 GitHub API 或 zip 尾部目录），不下载整个包。
 4. 写清单，再把应用按文件名插入 README 表格。
 5. 用 `python -m json.tool bucket/<app>.json` 校验 JSON。
 
@@ -26,15 +26,11 @@ description: >-
 2. 免安装单文件 exe。下载名带版本时，用 Scoop 重命名片段 `url#/app.exe`。
 3. 只有安装器时才用安装器。静默参数必须来自上游文档，并安装到 `$dir`。
 
-上游或 Scoop Extras 已有清单时，用它核对 `bin`、`persist`、`checkver` 和 `autoupdate`。当前版本的哈希仍要下载后自己计算。
+上游或 Scoop Extras 已有清单时，用它核对 `bin`、`persist`、`checkver` 和 `autoupdate`。哈希直接用 GitHub asset `digest` 字段。
 
-GitHub API 可能返回 403。改用 Release 页面、`gh` 或 `git ls-remote --tags`。本机可能没有 `Get-FileHash`，用：
+GitHub API 可能返回 403。改用 Release 页面、`gh` 或 `git ls-remote --tags`。
 
-```powershell
-certutil.exe -hashfile <file> SHA256
-```
-
-用 `tar -tf` 确认 exe 的相对路径。压缩包有顶层目录时写 `extract_dir`。
+不下载安装包实测。哈希用 GitHub asset 的 `digest` 字段（格式 `sha256:<hex>`，取冒号后的十六进制）。包内结构（顶层目录、入口 exe）通过 API 元数据或只拉取 zip 末尾的 central directory 来确认，不下载整个文件。
 
 ## 清单
 
@@ -64,7 +60,7 @@ certutil.exe -hashfile <file> SHA256
 ## 完成前核对
 
 - JSON 能被 `python -m json.tool` 解析。
-- 哈希是本次下载文件的 SHA-256；上游有 `.sha256` 时两者一致。
+- 哈希取自 GitHub asset 的 `digest` 字段；上游有 `.sha256` 时与之一致。
 - `bin` 和 `shortcuts` 指向包内实际存在的 exe。
 - `persist` 目录已由上游实现或官方清单证实。
 - 没有提交，也没有推送。
