@@ -8,7 +8,6 @@
         "上游提供 .sha256 校验文件",
         "卸载时会移除开机启动项和桌面快捷方式"
     ],
-    "innosetup": true,
     "architecture": {
         "64bit": {
             "url": "https://github.com/Tianyu199509/DeskBox/releases/download/v1.6.2/DeskBox_Setup_1.6.2_x64.exe",
@@ -25,6 +24,14 @@
             "/SUPPRESSMSGBOXES",
             "/NORESTART",
             "/DIR=\"$dir\""
+        ]
+    },
+    "uninstaller": {
+        "file": "unins000.exe",
+        "args": [
+            "/VERYSILENT",
+            "/SUPPRESSMSGBOXES",
+            "/NORESTART"
         ]
     },
     "bin": "DeskBox.exe",
