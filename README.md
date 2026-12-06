@@ -25,7 +25,7 @@ README.md     # 本文件
 | 应用 | 描述 | 版本 |
 |------|------|------|
 | [activitywatch-plus](https://github.com/guyu-guyu/activitywatch-plus) | ActivityWatch 个人增强版 — 自动时间追踪，在官方桌面版基础上为 aw-qt 增加 WebDAV 自动备份 | 0.14.4b1-plus.2 |
-| [airsnip](https://github.com/bd-dxg/airsnip) | 轻量 Windows 截图标注工具 — 支持截图、标注、长截图、贴图和多格式保存 | 1.1.1 |
+| [airsnip](https://github.com/bd-dxg/airsnip) | 轻量 Windows 截图标注工具 — 支持截图、标注、长截图、贴图和多格式保存 | 1.1.2 |
 | [arke](https://github.com/Koimsurai/Arke) | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. | 0.11.2 |
 | [autovideocompressor](https://github.com/guyu-guyu/AutoVideoCompressor) | 视频素材定时压缩工具 — 自动扫描目录、调用 ffmpeg 压缩、支持 Per-directory 配置和 cron 调度 | 0.3.4 |
 | [basalt](https://github.com/erikjuhani/basalt) | 在终端里管理 Obsidian vault 和笔记的 TUI | 0.14.0 |
@@ -38,9 +38,9 @@ README.md     # 本文件
 | [materializr](https://materializr.com) | 开源参数化 3D CAD — 约束草图、实体建模、螺纹、SVG 与文字雕刻，导出 STL/STEP 等格式，含桌面端与移动端 | 1.8.0 |
 | [msime](https://msime.app) | 水杉输入法 Windows 版 — TSF 输入法核心、服务、GUI 与设置页（内测） | 0.15.0 |
 | [pulse](https://github.com/jimmgreen/pulse) | 现代 Windows 文件管理器 — 多窗格工作区、索引与拼音搜索、丰富预览、标签和批量重命名 | 1.0.62 |
-| [rustyfiles](https://rustyfiles.com) | 用 Rust 编写的 Windows 文件管理器 — 标签页、双栏、压缩包当文件夹打开、空格预览 | 1.1.1 |
-| [snowshot](https://snowshot.top) | 截图、标注、贴图、文字识别和屏幕录屏工具 | 1.7.6 |
-| [solidcraft](https://solidcraft.io) | 开源参数化 3D CAD 应用 — 纯 Rust 编写，草图与约束、参数化特征时间轴、装配与钣金，含桌面端、浏览器端和无头 CLI/MCP 服务器 | 0.55.0 |
+| [rustyfiles](https://rustyfiles.com) | 用 Rust 编写的 Windows 文件管理器 — 标签页、双栏、压缩包当文件夹打开、空格预览 | 1.1.3 |
+| [snowshot](https://snowshot.top) | 截图、标注、贴图、文字识别和屏幕录屏工具 | 1.7.7 |
+| [solidcraft](https://solidcraft.io) | 开源参数化 3D CAD 应用 — 纯 Rust 编写，草图与约束、参数化特征时间轴、装配与钣金，含桌面端、浏览器端和无头 CLI/MCP 服务器 | 0.56.0 |
 | [tagstudio](https://docs.tagstud.io/) | 以用户为中心的照片和文件管理工具 — 基于标签和字段组织文件，类似 Obsidian vault 的库概念，支持丰富预览与跨平台 | 9.6.4 |
 | [ztools](https://github.com/ZToolsCenter/ZTools) | 开源应用启动器与插件平台 — uTools 的开源实现，拼音/正则快速搜索、插件市场、剪贴板历史、超级面板与主题定制 | 3.3.0 |
 <!-- APPS_TABLE_END -->
