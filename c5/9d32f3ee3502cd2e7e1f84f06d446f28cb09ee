@@ -1,0 +1,21 @@
+bucket/misterdownloadmanager.json
+  s_f62f783d0e3c28::t_9a7e6fb3fc4360 1-42
+README.md
+  s_f62f783d0e3c28::t_e4e411a5cad578 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c59d32f3ee3502cd2e7e1f84f06d446f28cb09ee",
+  "prompts": {},
+  "sessions": {
+    "s_f62f783d0e3c28": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7e0ef521-9dc7-4406-878d-87339d8155eb",
+        "model": "auto-smart"
+      },
+      "human_author": "leijieliu <leijieliu@tencent.com>"
+    }
+  }
+}
