@@ -1,0 +1,47 @@
+{
+    "version": "02.09.02.62",
+    "description": "Bambu Studio — BambuLab 官方切片软件，支持多板、AMS 多材料、局域网与云端打印机控制",
+    "homepage": "https://github.com/bambulab/BambuStudio",
+    "license": "AGPL-3.0-or-later",
+    "notes": [
+        "使用官方 NSIS 安装器安装，会注册 bambustudio:// 协议和 .3mf / .stl 文件关联，支持 MakerWorld 的“在 Bambu Studio 中打开”",
+        "安装器会将 Bambu Studio 安装到 C:\\Program Files\\Bambu Studio（非 Scoop 目录），Scoop 仅负责下载和调用安装器",
+        "需要 Microsoft Visual C++ 2015-2022 x64 运行库（scoop install extras/vcredist2022）和 Edge WebView2 Runtime（Windows 10/11 通常已内置）",
+        "程序未签名或证书校验时，首次运行可能触发 Windows SmartScreen",
+        "升级请使用 scoop update bambu-studio；软件内检查更新会让 Scoop 记录的版本和实际文件不一致"
+    ],
+    "suggest": {
+        "Microsoft Visual C++ Redistributables": "extras/vcredist2022"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/Bambu_Studio_win-v02.09.02.62-20261124164959.exe",
+            "hash": "f2c038305625c59c3cdf1cb30da7e8625e9bf1b132cc1be7c58a9e1e3903d022"
+        }
+    },
+    "installer": {
+        "script": [
+            "Start-Process \"$dir\\$(split-path $url -Leaf)\" -ArgumentList '/S' -Wait -PassThru | Select-Object -ExpandProperty ExitCode"
+        ]
+    },
+    "uninstaller": {
+        "script": [
+            "Get-ChildItem 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall' -ErrorAction SilentlyContinue | Get-ItemProperty -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -like 'Bambu Studio*' } | ForEach-Object {",
+            "    if ($_.QuietUninstallString) { Start-Process cmd -ArgumentList \"/c $($_.QuietUninstallString)\" -Wait }",
+            "    elseif ($_.UninstallString) { Start-Process cmd -ArgumentList \"/c $($_.UninstallString) /S\" -Wait }",
+            "}"
+        ]
+    },
+    "checkver": {
+        "github": "https://api.github.com/repos/bambulab/BambuStudio/releases/latest",
+        "jsonpath": "$..assets[?(@.browser_download_url =~ /Bambu_Studio_win-.*\\.exe/i)].browser_download_url",
+        "regex": "download/(?<tag>v(?<version>[\\d.]+))/(?<filename>Bambu_Studio_win-v[\\d.]+-\\d+\\.exe)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/bambulab/BambuStudio/releases/download/$matchTag/$matchFilename"
+            }
+        }
+    }
+}
