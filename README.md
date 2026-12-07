@@ -36,6 +36,7 @@ README.md     # 本文件
 | [epicgameslauncher](https://store.epicgames.com/download) | Epic Games 官方游戏启动器（v2 预览版）— 购买、下载和启动 Epic 游戏与虚幻引擎资源 | 0.129.0 |
 | [esearch](https://github.com/xushengfeng/eSearch) | 截屏、OCR、搜索、翻译、贴图、滚动截屏和录屏工具 | 15.8.0 |
 | [materializr](https://materializr.com) | 开源参数化 3D CAD — 约束草图、实体建模、螺纹、SVG 与文字雕刻，导出 STL/STEP 等格式，含桌面端与移动端 | 1.8.0 |
+| [misterdownloadmanager](https://misterdownloadmanager.com) | 开源下载管理器 — 多连接加速、断点续传、视频与图库抓取、种子下载 | 0.5.2 |
 | [msime](https://msime.app) | 水杉输入法 Windows 版 — TSF 输入法核心、服务、GUI 与设置页（内测） | 0.15.0 |
 | [pulse](https://github.com/jimmgreen/pulse) | 现代 Windows 文件管理器 — 多窗格工作区、索引与拼音搜索、丰富预览、标签和批量重命名 | 1.0.62 |
 | [rustyfiles](https://rustyfiles.com) | 用 Rust 编写的 Windows 文件管理器 — 标签页、双栏、压缩包当文件夹打开、空格预览 | 1.1.3 |

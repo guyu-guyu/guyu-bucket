@@ -1,0 +1,42 @@
+{
+    "version": "0.5.2",
+    "description": "开源下载管理器 — 多连接加速、断点续传、视频与图库抓取、种子下载",
+    "homepage": "https://misterdownloadmanager.com",
+    "license": "GPL-3.0-or-later",
+    "notes": [
+        "便携版：下载列表和设置保存在 data，升级或普通卸载会保留",
+        "仅支持 Windows 10 及以上的 64 位系统；浏览器集成需要官方安装器，便携版不能接管浏览器下载",
+        "程序未签名，首次运行可能触发 Windows SmartScreen，选择“更多信息”→“仍要运行”即可",
+        "请使用 scoop update misterdownloadmanager 更新；使用软件内的检查更新会让 Scoop 记录的版本和实际文件不一致"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.5.2/MisterDownloadManager-0.5.2-portable.zip",
+            "hash": "0907a6c6aed5c4967e89549e883147d2b33b073e6f8b0d914dff84d32f3b7cf7",
+            "extract_dir": "MisterDownloadManager-0.5.2-portable"
+        }
+    },
+    "bin": [
+        "misterdownloadmanager.exe",
+        "misterdownloadmanager-cli.exe",
+        "misterdownloadmanager-mcp.exe"
+    ],
+    "shortcuts": [
+        [
+            "misterdownloadmanager.exe",
+            "Mister Download Manager"
+        ]
+    ],
+    "persist": "data",
+    "checkver": {
+        "github": "https://github.com/anefzaoui/misterdownloadmanager"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/MisterDownloadManager-$version-portable.zip",
+                "extract_dir": "MisterDownloadManager-$version-portable"
+            }
+        }
+    }
+}
