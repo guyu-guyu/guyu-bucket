@@ -20,7 +20,23 @@
         }
     },
     "installer": {
-        "type": "nsis"
+        "script": [
+            "# Scoop runs NSIS installers non-elevated, but this installer requires admin",
+            "# (writes Program Files + HKLM bambustudio:// protocol) and silently exits otherwise.",
+            "# Run it elevated via UAC. Plain script (no type/args) so Scoop keeps the exe for this hook.",
+            "Start-Process -FilePath \"$dir\\$fname\" -ArgumentList '/S' -Verb RunAs -Wait"
+        ]
+    },
+    "uninstaller": {
+        "script": [
+            "# Scoop only deletes the app dir (which holds just the downloaded installer);",
+            "# the real NSIS install lives in Program Files, so run its uninstaller elevated.",
+            "$roots = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall'",
+            "$entry = $roots | ForEach-Object { Get-ChildItem $_ -ErrorAction SilentlyContinue | Get-ItemProperty -ErrorAction SilentlyContinue } | Where-Object { $_.DisplayName -like 'Bambu Studio*' } | Select-Object -First 1",
+            "if ($entry -and $entry.UninstallString) {",
+            "    Start-Process -FilePath $entry.UninstallString -ArgumentList '/S' -Verb RunAs -Wait",
+            "}"
+        ]
     },
     "checkver": {
         "github": "https://api.github.com/repos/bambulab/BambuStudio/releases/latest",
