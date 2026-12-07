@@ -20,17 +20,7 @@
         }
     },
     "installer": {
-        "script": [
-            "Start-Process \"$dir\\$(split-path $url -Leaf)\" -ArgumentList '/S' -Wait -PassThru | Select-Object -ExpandProperty ExitCode"
-        ]
-    },
-    "uninstaller": {
-        "script": [
-            "Get-ChildItem 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall' -ErrorAction SilentlyContinue | Get-ItemProperty -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -like 'Bambu Studio*' } | ForEach-Object {",
-            "    if ($_.QuietUninstallString) { Start-Process cmd -ArgumentList \"/c $($_.QuietUninstallString)\" -Wait }",
-            "    elseif ($_.UninstallString) { Start-Process cmd -ArgumentList \"/c $($_.UninstallString) /S\" -Wait }",
-            "}"
-        ]
+        "type": "nsis"
     },
     "checkver": {
         "github": "https://api.github.com/repos/bambulab/BambuStudio/releases/latest",
