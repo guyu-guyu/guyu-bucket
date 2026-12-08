@@ -1,0 +1,22 @@
+bucket/argus.json
+  s_6643621f0f8067::t_f7b6eaa63c1907 1-6,10-12,15-16,19-20,36-48,50-51,53-56
+  s_6643621f0f8067::t_db03933d4c81ed 7-9,13-14,17-18,21-35,49,52
+README.md
+  s_6643621f0f8067::t_bae899a71cefbd 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c335ed7d555334dbd1f0269615a4810ccfb3c9d5",
+  "prompts": {},
+  "sessions": {
+    "s_6643621f0f8067": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "08acba5b-e3ae-4058-a94f-1810fd83ae92",
+        "model": "auto-smart"
+      },
+      "human_author": "leijieliu <leijieliu@tencent.com>"
+    }
+  }
+}
