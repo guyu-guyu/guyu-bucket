@@ -26,6 +26,7 @@ README.md     # 本文件
 |------|------|------|
 | [activitywatch-plus](https://github.com/guyu-guyu/activitywatch-plus) | ActivityWatch 个人增强版 — 自动时间追踪，在官方桌面版基础上为 aw-qt 增加 WebDAV 自动备份 | 0.14.4b1-plus.2 |
 | [airsnip](https://github.com/bd-dxg/airsnip) | 轻量 Windows 截图标注工具 — 支持截图、标注、长截图、贴图和多格式保存 | 1.1.2 |
+| [argus](https://argustask.com) | 现代 Windows 任务管理器 — 基于 Rust 和 GPUI Kit 构建 | 0.8.0 |
 | [arke](https://github.com/Koimsurai/Arke) | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. | 0.11.2 |
 | [autovideocompressor](https://github.com/guyu-guyu/AutoVideoCompressor) | 视频素材定时压缩工具 — 自动扫描目录、调用 ffmpeg 压缩、支持 Per-directory 配置和 cron 调度 | 0.3.4 |
 | [bambu-studio](https://github.com/bambulab/BambuStudio) | Bambu Studio — BambuLab 官方切片软件，支持多板、AMS 多材料、局域网与云端打印机控制 | 02.09.02.62 |
