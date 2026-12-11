@@ -1,5 +1,5 @@
 {
-    "version": "0.60.1",
+    "version": "0.61.0",
     "description": "开源参数化 3D CAD 应用 — 纯 Rust 编写，草图与约束、参数化特征时间轴、装配与钣金，含桌面端、浏览器端和无头 CLI/MCP 服务器",
     "homepage": "https://solidcraft.io",
     "license": "MIT,Apache-2.0",
@@ -10,19 +10,19 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.60.1/solidcraft-0.60.1-windows-x64-portable.zip",
-            "hash": "aae0ed541449887c7adebd0663d0ab50f60465b56aefd49f81f166047095e601",
-            "extract_dir": "solidcraft-0.60.1-windows-x64-portable"
+            "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.61.0/solidcraft-0.61.0-windows-x64-portable.zip",
+            "hash": "7cbd9e2fd00dd9e724363ee14c2530496c3ad81d43ae5843572ee6109425513e",
+            "extract_dir": "solidcraft-0.61.0-windows-x64-portable"
         },
         "arm64": {
-            "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.60.1/solidcraft-0.60.1-windows-arm64-portable.zip",
-            "hash": "9054800d38c1dcb7dde684cf74f3e75212cc7a563f76816d02e194f078ff5c6d",
-            "extract_dir": "solidcraft-0.60.1-windows-arm64-portable"
+            "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.61.0/solidcraft-0.61.0-windows-arm64-portable.zip",
+            "hash": "80244ffae92cf127fe7e63435de045513adf665a8b2887ac50686b158a0cf1f7",
+            "extract_dir": "solidcraft-0.61.0-windows-arm64-portable"
         },
         "32bit": {
-            "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.60.1/solidcraft-0.60.1-windows-x86-portable.zip",
-            "hash": "2dad59aec004b31b04c844bec727fc6476e913ba8866fd887be8a845643b0ed8",
-            "extract_dir": "solidcraft-0.60.1-windows-x86-portable"
+            "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.61.0/solidcraft-0.61.0-windows-x86-portable.zip",
+            "hash": "52fdb4d6934cf1b79ebda6e1151fc72e660b759f461e2620bab96c178de351a5",
+            "extract_dir": "solidcraft-0.61.0-windows-x86-portable"
         }
     },
     "bin": [
