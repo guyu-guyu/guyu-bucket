@@ -37,6 +37,7 @@ README.md     # 本文件
 | [emeraldian](https://github.com/iamrohithrnair/emeraldian) | 在终端里浏览和编辑 Obsidian vault 的 TUI — 三栏布局、实时预览、反向链接和图谱 | 0.10.2 |
 | [epicgameslauncher](https://store.epicgames.com/download) | Epic Games 官方游戏启动器（v2 预览版）— 购买、下载和启动 Epic 游戏与虚幻引擎资源 | 0.134.0 |
 | [esearch](https://github.com/xushengfeng/eSearch) | 截屏、OCR、搜索、翻译、贴图、滚动截屏和录屏工具 | 15.8.0 |
+| [fastsh](https://github.com/QwinkleTee/fastsh) | Windows 10/11 原生命令执行器、网页正文提取器和 MCP 服务器 — 单个 Rust 可执行文件，为零散的 shell 调用提速，并支持 22 种 AI 客户端 | 1.4.3 |
 | [materializr](https://materializr.com) | 开源参数化 3D CAD — 约束草图、实体建模、螺纹、SVG 与文字雕刻，导出 STL/STEP 等格式，含桌面端与移动端 | 1.8.0 |
 | [misterdownloadmanager](https://misterdownloadmanager.com) | 开源下载管理器 — 多连接加速、断点续传、视频与图库抓取、种子下载 | 0.5.2 |
 | [msime](https://msime.app) | 水杉输入法 Windows 版 — TSF 输入法核心、服务、GUI 与设置页（内测） | 0.15.0 |
