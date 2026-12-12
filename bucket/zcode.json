@@ -1,0 +1,65 @@
+{
+    "version": "4.2.0",
+    "description": "面向长周期任务的智能体开发环境（ADE），内置 zcode CLI",
+    "homepage": "https://zcode.z.ai/en",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://zcode.z.ai/en/terms"
+    },
+    "notes": [
+        "终端运行 zcode 打开 TUI，或 zcode -p \"...\" 以 headless 模式执行单条 prompt",
+        "CLI 本体是 resources\\glm\\zcode.cjs，通过同目录的 zcode.cmd 调用系统 node，因此依赖 nodejs",
+        "此清单基于官方 extras 的 zcode，仅增加了 CLI 包装；升级请用 scoop update guyu-bucket/zcode"
+    ],
+    "depends": "nodejs",
+    "architecture": {
+        "64bit": {
+            "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/windows-x64/ZCode-4.2.0-win-x64.exe#/dl.7z",
+            "hash": "5575bcdd5552ac762ea8eae0bccc8806eb5178bc698712d63a14fb583066cb74"
+        },
+        "arm64": {
+            "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/windows-arm64/ZCode-4.2.0-win-arm64.exe#/dl.7z",
+            "hash": "94d3d9c17e05296ebdc0c55c70a4297cc71f8b26473bcfbd21af330f6e93a374"
+        }
+    },
+    "installer": {
+        "script": [
+            "Get-Item -Path \"$dir\\`$PLUGINSDIR\\app*.7z\" | Expand-7zipArchive -DestinationPath \"$dir\"",
+            "Remove-Item -Path \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse -Force"
+        ]
+    },
+    "post_install": [
+        "# CLI 包装器：把 zcode.cjs 暴露成 PATH 上的 zcode 命令（Scoop 的 shim 不支持 .cjs）",
+        "$wrapper = @(",
+        "    '@echo off'",
+        "    'node \"%~dp0resources\\glm\\zcode.cjs\" %*'",
+        ") -join \"`r`n\"",
+        "Set-Content -Path \"$dir\\zcode.cmd\" -Value $wrapper -Encoding ascii",
+        "# 禁用内置更新，避免与 Scoop 的版本管理冲突",
+        "$yaml = \"$dir\\resources\\app-update.yml\"",
+        "$content = Get-Content -Path $yaml | ForEach-Object {",
+        "    if ($_.StartsWith('url')) { \"$($_.Replace('url', '# url')) # Disabled by Scoop\" } else { $_ }",
+        "}",
+        "Set-Content $yaml -Value $content -Encoding ascii"
+    ],
+    "bin": "zcode.cmd",
+    "shortcuts": [
+        [
+            "ZCode.exe",
+            "ZCode"
+        ]
+    ],
+    "checkver": {
+        "regex": "ZCode-(?<version>\\d+(?:\\.\\d+)+)-win-x64\\.exe"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://cdn-zcode.z.ai/zcode/electron/releases/$version/windows-x64/ZCode-$version-win-x64.exe#/dl.7z"
+            },
+            "arm64": {
+                "url": "https://cdn-zcode.z.ai/zcode/electron/releases/$version/windows-arm64/ZCode-$version-win-arm64.exe#/dl.7z"
+            }
+        }
+    }
+}
