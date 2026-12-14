@@ -1,5 +1,5 @@
 {
-    "version": "1.4.3",
+    "version": "1.5.0",
     "description": "Windows 10/11 原生命令执行器、网页正文提取器和 MCP 服务器 — 单个 Rust 可执行文件，为零散的 shell 调用提速，并支持 22 种 AI 客户端",
     "homepage": "https://github.com/QwinkleTee/fastsh",
     "license": "MIT",
@@ -12,12 +12,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/QwinkleTee/fastsh/releases/download/v1.4.3/fastsh-windows-x86_64.exe#/fastsh.exe",
-            "hash": "895a10763ae2c32b0e36aaf9a476a0842c38165e005158137a44ec35ace7c2f3"
+            "url": "https://github.com/QwinkleTee/fastsh/releases/download/v1.5.0/fastsh-windows-x86_64.exe#/fastsh.exe",
+            "hash": "046610d0efe44779a141b7a0841a88f02cd82d963743ce61c731a7d918d3d89d"
         },
         "arm64": {
-            "url": "https://github.com/QwinkleTee/fastsh/releases/download/v1.4.3/fastsh-windows-arm64.exe#/fastsh.exe",
-            "hash": "0505c8fed3089c28a013a449e535b628c9e7eb208e21ffc75803cbc8c208ca82"
+            "url": "https://github.com/QwinkleTee/fastsh/releases/download/v1.5.0/fastsh-windows-arm64.exe#/fastsh.exe",
+            "hash": "153c1d828cb62233e84af70c5a01b8d08c96d2a15934333bcb986bc10479207b"
         }
     },
     "bin": "fastsh.exe",
@@ -32,20 +32,20 @@
     },
     "autoupdate": {
         "architecture": {
-        "64bit": {
-            "url": "https://github.com/QwinkleTee/fastsh/releases/download/v$version/fastsh-windows-x86_64.exe#/fastsh.exe",
-            "hash": {
-                "url": "https://github.com/QwinkleTee/fastsh/releases/download/v$version/SHA256SUMS.txt",
-                "regex": "([a-f0-9]{64})\\s+fastsh-windows-x86_64\\.exe"
-            }
-        },
-        "arm64": {
-            "url": "https://github.com/QwinkleTee/fastsh/releases/download/v$version/fastsh-windows-arm64.exe#/fastsh.exe",
-            "hash": {
-                "url": "https://github.com/QwinkleTee/fastsh/releases/download/v$version/SHA256SUMS.txt",
-                "regex": "([a-f0-9]{64})\\s+fastsh-windows-arm64\\.exe"
+            "64bit": {
+                "url": "https://github.com/QwinkleTee/fastsh/releases/download/v$version/fastsh-windows-x86_64.exe#/fastsh.exe",
+                "hash": {
+                    "url": "https://github.com/QwinkleTee/fastsh/releases/download/v$version/SHA256SUMS.txt",
+                    "regex": "([a-f0-9]{64})\\s+fastsh-windows-x86_64\\.exe"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/QwinkleTee/fastsh/releases/download/v$version/fastsh-windows-arm64.exe#/fastsh.exe",
+                "hash": {
+                    "url": "https://github.com/QwinkleTee/fastsh/releases/download/v$version/SHA256SUMS.txt",
+                    "regex": "([a-f0-9]{64})\\s+fastsh-windows-arm64\\.exe"
+                }
             }
         }
     }
-}
 }
