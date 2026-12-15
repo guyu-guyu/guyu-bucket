@@ -1,0 +1,21 @@
+README.md
+  s_ea218dd4fd2a32::t_53f273f619fa43 36
+bucket/copybox.json
+  s_ea218dd4fd2a32::t_fd949d08dd280f 1-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a27252aad56631b9126c7e6b6662f859c45f3740",
+  "prompts": {},
+  "sessions": {
+    "s_ea218dd4fd2a32": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d80ef10b-b561-454d-b99d-150873f406fb",
+        "model": "auto-smart"
+      },
+      "human_author": "leijieliu <leijieliu@tencent.com>"
+    }
+  }
+}
