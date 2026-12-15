@@ -33,6 +33,7 @@ README.md     # 本文件
 | [bambu-studio](https://github.com/bambulab/BambuStudio) | Bambu Studio — BambuLab 官方切片软件，支持多板、AMS 多材料、局域网与云端打印机控制 | 02.09.02.62 |
 | [basalt](https://github.com/erikjuhani/basalt) | 在终端里管理 Obsidian vault 和笔记的 TUI | 0.14.0 |
 | [concat](https://github.com/jub0t/Concat) | 免费开源跨平台视频编辑器 — 自动字幕、语音合成、背景移除、关键帧动画、多轨剪辑与 4K 导出，全部本地运行，另含 MCP 服务器与 JSON-RPC API | 0.2.14 |
+| [copybox](https://github.com/1Than499/CopyBox) | 纯 Rust 原生 Windows 离线隐私剪贴板管理器与效率抽屉 — 支持顺序粘贴队列、离线 OCR、局域网扫码互传与敏感信息自动打码 | 4.9.4 |
 | [deskbox](https://deskbox.fun) | 免费开源 Windows 桌面整理工具 — WinUI 3 原生小组件，将桌面图标归入分区、支持壁纸与主题 | 1.6.2 |
 | [elyterminal](https://github.com/ELY-Open-Source/ELYTerminal) | 跨平台终端 — 基于 GPUI 和 Ely 组件，左侧会话、中间终端、右侧 Git 或文件 | 0.2.9 |
 | [emeraldian](https://github.com/iamrohithrnair/emeraldian) | 在终端里浏览和编辑 Obsidian vault 的 TUI — 三栏布局、实时预览、反向链接和图谱 | 0.10.2 |
