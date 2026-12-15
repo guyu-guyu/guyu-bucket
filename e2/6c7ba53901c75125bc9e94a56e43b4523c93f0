@@ -1,0 +1,19 @@
+bucket/fastsh.json
+  s_f5d64d8a1dae3c::t_bce00bb0b9ab18 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e26c7ba53901c75125bc9e94a56e43b4523c93f0",
+  "prompts": {},
+  "sessions": {
+    "s_f5d64d8a1dae3c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aebf0a6e-7be8-46c2-8972-81572445a512",
+        "model": "unknown"
+      },
+      "human_author": "leijieliu <leijieliu@tencent.com>"
+    }
+  }
+}
