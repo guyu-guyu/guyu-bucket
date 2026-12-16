@@ -1,5 +1,5 @@
 {
-    "version": "0.135.0",
+    "version": "0.136.1",
     "description": "Epic Games 官方游戏启动器（v2 预览版）— 购买、下载和启动 Epic 游戏与虚幻引擎资源",
     "homepage": "https://store.epicgames.com/download",
     "license": "Freeware",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://content-download-egs.distro.on.epicgames.com/Builds/EGLv2/0.135.0%2Bg3516e57/Windows/EpicGamesLauncherSetup.exe?launcherfilename=EpicGamesLauncherSetup.exe#/setup.exe",
-            "hash": "ad750e33f65aa32a628ac50f99914e3110917174d1a9f679f2ba0667065b5f2b"
+            "url": "https://content-download-egs.distro.on.epicgames.com/Builds/EGLv2/0.136.1%2Bg832208c/Windows/EpicGamesLauncherSetup.exe?launcherfilename=EpicGamesLauncherSetup.exe#/setup.exe",
+            "hash": "1f5862a76057cfe326813d1f9786146185b2e2179e5bec84f8d91cb0558fce4f"
         }
     },
     "installer": {
