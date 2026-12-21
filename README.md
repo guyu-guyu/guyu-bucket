@@ -25,10 +25,10 @@ README.md     # 本文件
 | 应用 | 描述 | 版本 |
 |------|------|------|
 | [activitywatch-plus](https://github.com/guyu-guyu/activitywatch-plus) | ActivityWatch 个人增强版 — 自动时间追踪，在官方桌面版基础上为 aw-qt 增加 WebDAV 自动备份 | 0.14.4b1-plus.2 |
-| [airsnip](https://github.com/bd-dxg/airsnip) | 轻量 Windows 截图标注工具 — 支持截图、标注、长截图、贴图和多格式保存 | 1.2.1 |
+| [airsnip](https://github.com/bd-dxg/airsnip) | 轻量 Windows 截图标注工具 — 支持截图、标注、长截图、贴图和多格式保存 | 1.2.2 |
 | [animeko](https://animeko.org) | 一站式弹幕追番平台 — 找番、追番、看番，支持 Bangumi 云收藏同步、离线缓存、BitTorrent 与弹幕云过滤 | 6.4.1 |
 | [argus](https://argustask.com) | 现代 Windows 任务管理器 — 基于 Rust 和 GPUI Kit 构建 | 0.9.1 |
-| [arke](https://github.com/Koimsurai/Arke) | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. | 0.14.0 |
+| [arke](https://github.com/Koimsurai/Arke) | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. | 0.14.1 |
 | [autovideocompressor](https://github.com/guyu-guyu/AutoVideoCompressor) | 视频素材定时压缩工具 — 自动扫描目录、调用 ffmpeg 压缩、支持 Per-directory 配置和 cron 调度 | 0.3.4 |
 | [bambu-studio](https://github.com/bambulab/BambuStudio) | Bambu Studio — BambuLab 官方切片软件，支持多板、AMS 多材料、局域网与云端打印机控制 | 02.09.02.62 |
 | [basalt](https://github.com/erikjuhani/basalt) | 在终端里管理 Obsidian vault 和笔记的 TUI | 0.14.0 |
@@ -44,8 +44,8 @@ README.md     # 本文件
 | [misterdownloadmanager](https://misterdownloadmanager.com) | 开源下载管理器 — 多连接加速、断点续传、视频与图库抓取、种子下载 | 0.6.1 |
 | [msime](https://msime.app) | 水杉输入法 Windows 版 — TSF 输入法核心、服务、GUI 与设置页（内测） | 0.15.0 |
 | [pulse](https://github.com/jimmgreen/pulse) | 现代 Windows 文件管理器 — 多窗格工作区、索引与拼音搜索、丰富预览、标签和批量重命名 | 1.0.64 |
-| [rustyfiles](https://rustyfiles.com) | 用 Rust 编写的 Windows 文件管理器 — 标签页、双栏、压缩包当文件夹打开、空格预览 | 1.3.1 |
-| [snowshot](https://snowshot.top) | 截图、标注、贴图、文字识别和屏幕录屏工具 | 1.9.1 |
+| [rustyfiles](https://rustyfiles.com) | 用 Rust 编写的 Windows 文件管理器 — 标签页、双栏、压缩包当文件夹打开、空格预览 | 1.3.2 |
+| [snowshot](https://snowshot.top) | 截图、标注、贴图、文字识别和屏幕录屏工具 | 1.9.2 |
 | [solidcraft](https://solidcraft.io) | 开源参数化 3D CAD 应用 — 纯 Rust 编写，草图与约束、参数化特征时间轴、装配与钣金，含桌面端、浏览器端和无头 CLI/MCP 服务器 | 0.68.0 |
 | [tagstudio](https://docs.tagstud.io/) | 以用户为中心的照片和文件管理工具 — 基于标签和字段组织文件，类似 Obsidian vault 的库概念，支持丰富预览与跨平台 | 9.6.4 |
 | [whoshitsonmyc](https://whoshitsonmyc.com) | Windows 磁盘空间增长排查工具 — 对比两份快照定位新增占用，支持批量清理、目录迁移与后台监控 | 1.2.5 |
