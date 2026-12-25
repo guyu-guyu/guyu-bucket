@@ -1,0 +1,19 @@
+bucket/copybox.json
+  s_0643ee64e5f9f8::t_923a31bab7e2bb 8,23-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a897abd8e834c5a153ec67b8db917e1834b7c283",
+  "prompts": {},
+  "sessions": {
+    "s_0643ee64e5f9f8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "81c5129a-ade3-4ef6-966a-c17480dbb28f",
+        "model": "unknown"
+      },
+      "human_author": "leijieliu <leijieliu@tencent.com>"
+    }
+  }
+}
