@@ -40,13 +40,16 @@ README.md     # 本文件
 | [epicgameslauncher](https://store.epicgames.com/download) | Epic Games 官方游戏启动器（v2 预览版）— 购买、下载和启动 Epic 游戏与虚幻引擎资源 | 0.139.0 |
 | [esearch](https://github.com/xushengfeng/eSearch) | 截屏、OCR、搜索、翻译、贴图、滚动截屏和录屏工具 | 15.8.0 |
 | [fastsh](https://github.com/QwinkleTee/fastsh) | Windows 10/11 原生命令执行器、网页正文提取器和 MCP 服务器 — 单个 Rust 可执行文件，为零散的 shell 调用提速，并支持 22 种 AI 客户端 | 2.0.3 |
+| [lumen](https://surfire.github.io/Lumen/) | 原生 Rust 桌面启动器与全盘搜索工具 — 毫秒级全盘与拼音搜索、打开/保存对话框快速切换、PDF 预览及免费离线 AI 与以图搜图 | 0.15.0 |
 | [materializr](https://materializr.com) | 开源参数化 3D CAD — 约束草图、实体建模、螺纹、SVG 与文字雕刻，导出 STL/STEP 等格式，含桌面端与移动端 | 1.8.0 |
 | [misterdownloadmanager](https://misterdownloadmanager.com) | 开源下载管理器 — 多连接加速、断点续传、视频与图库抓取、种子下载 | 0.6.1 |
 | [mitcad](https://mitcad.org) | 开源参数化 3D CAD 应用 — 支持草图约束、参数化特征时间轴与装配体，可导入 FreeCAD/.f3d/SolidCraft/IFC/DWG 等多种格式并附带历史记录，含 CLI 与内置渲染器 | 0.97.0 |
 | [msime](https://msime.app) | 水杉输入法 Windows 版 — TSF 输入法核心、服务、GUI 与设置页（内测） | 0.16.1 |
+| [penna](https://github.com/storyAura/Penna) | Penna 羽毛笔 — 面向文生图正面提示词的桌面创作工作台，支持 Agent 协同写词、区域控制、漫画分镜、本地反推与 ComfyUI 出图 | 1.0.4 |
 | [plinth](https://plinthwrite.com) | 本地优先的 Markdown 写作应用 — 纯 Rust 构建、无 WebView，实时所见即所得与源码模式 | 0.1.2 |
 | [pulse](https://github.com/jimmgreen/pulse) | 现代 Windows 文件管理器 — 多窗格工作区、索引与拼音搜索、丰富预览、标签和批量重命名 | 1.0.64 |
 | [rustyfiles](https://rustyfiles.com) | 用 Rust 编写的 Windows 文件管理器 — 标签页、双栏、压缩包当文件夹打开、空格预览 | 1.3.4 |
+| [serpentine3d](https://serpentine3d.com/) | 开源 NURBS 曲面建模器 — 基于 OpenCASCADE 内核的 Rhino 风格自由曲面建模工具，支持工程图输出、Rhino 命令体系与 AI/MCP 集成 | 0.17.1 |
 | [snowshot](https://snowshot.top) | 截图、标注、贴图、文字识别和屏幕录屏工具 | 1.9.7 |
 | [solidcraft](https://solidcraft.io) | 开源参数化 3D CAD 应用 — 纯 Rust 编写，草图与约束、参数化特征时间轴、装配与钣金，含桌面端、浏览器端和无头 CLI/MCP 服务器 | 0.74.0 |
 | [tagstudio](https://docs.tagstud.io/) | 以用户为中心的照片和文件管理工具 — 基于标签和字段组织文件，类似 Obsidian vault 的库概念，支持丰富预览与跨平台 | 9.6.4 |

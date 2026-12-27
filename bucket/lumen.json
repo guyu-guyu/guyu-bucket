@@ -1,0 +1,43 @@
+{
+    "version": "0.15.0",
+    "description": "原生 Rust 桌面启动器与全盘搜索工具 — 毫秒级全盘与拼音搜索、打开/保存对话框快速切换、PDF 预览及免费离线 AI 与以图搜图",
+    "homepage": "https://surfire.github.io/Lumen/",
+    "license": "MIT",
+    "notes": [
+        "便携版：支持 Windows 10 (1809+) / Windows 11，需 Edge WebView2 Evergreen Runtime（Win11 内置；Win10 可通过 winget install Microsoft.EdgeWebView2Runtime 安装）",
+        "包内含 portable.flag，索引、配置与离线模型保存在安装目录的 data 子目录（已通过 persist 持久化）",
+        "默认全局快捷键 Alt+Space；内置自动更新建议关闭并改用 Scoop 更新"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Surfire/Lumen/releases/download/v0.15.0/Lumen-0.15.0-win64-portable.zip",
+            "hash": "18a8a87987b77e1208159d89e32a79502e436a092a29aaf2e41f2ae61f4bc282"
+        }
+    },
+    "bin": [
+        [
+            "lumen-win.exe",
+            "lumen"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "lumen-win.exe",
+            "Lumen"
+        ]
+    ],
+    "persist": "data",
+    "checkver": {
+        "github": "https://github.com/Surfire/Lumen"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Surfire/Lumen/releases/download/v$version/Lumen-$version-win64-portable.zip"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/Surfire/Lumen/releases/download/v$version/SHA256SUMS.txt"
+        }
+    }
+}
