@@ -1,5 +1,5 @@
 {
-    "version": "0.15.0",
+    "version": "0.16.0",
     "description": "原生 Rust 桌面启动器与全盘搜索工具 — 毫秒级全盘与拼音搜索、打开/保存对话框快速切换、PDF 预览及免费离线 AI 与以图搜图",
     "homepage": "https://surfire.github.io/Lumen/",
     "license": "MIT",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Surfire/Lumen/releases/download/v0.15.0/Lumen-0.15.0-win64-portable.zip",
-            "hash": "18a8a87987b77e1208159d89e32a79502e436a092a29aaf2e41f2ae61f4bc282"
+            "url": "https://github.com/Surfire/Lumen/releases/download/v0.16.0/Lumen-0.16.0-win64-portable.zip",
+            "hash": "46f05ef1a302d71398e82b80578cc755cbadea09c3d5f3b7cf8d4eb5da78a402"
         }
     },
     "bin": [

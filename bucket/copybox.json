@@ -1,5 +1,5 @@
 {
-    "version": "5.2.1",
+    "version": "5.2.2",
     "description": "纯 Rust 原生 Windows 离线隐私剪贴板管理器与效率抽屉 — 支持顺序粘贴队列、离线 OCR、局域网扫码互传与敏感信息自动打码",
     "homepage": "https://github.com/1Than499/CopyBox",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/1Than499/CopyBox/releases/download/v5.2.1/CopyBox-v5.2.1-Windows-x64-Portable.zip",
-            "hash": "77cfebf57c7f4a0b6120251332811c6a12534050d2771a9ae3026c6905646134"
+            "url": "https://github.com/1Than499/CopyBox/releases/download/v5.2.2/CopyBox-v5.2.2-Windows-x64-Portable.zip",
+            "hash": "f1f9d31808a2d35fe9e6d3a12ad5eb902ff492ff418801cc81912a6cc30fa8bd"
         }
     },
     "bin": "CopyBox.exe",
