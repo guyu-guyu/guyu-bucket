@@ -45,6 +45,7 @@ README.md     # 本文件
 | [misterdownloadmanager](https://misterdownloadmanager.com) | 开源下载管理器 — 多连接加速、断点续传、视频与图库抓取、种子下载 | 0.6.1 |
 | [mitcad](https://mitcad.org) | 开源参数化 3D CAD 应用 — 支持草图约束、参数化特征时间轴与装配体，可导入 FreeCAD/.f3d/SolidCraft/IFC/DWG 等多种格式并附带历史记录，含 CLI 与内置渲染器 | 0.98.0 |
 | [msime](https://msime.app) | 水杉输入法 Windows 版 — TSF 输入法核心、服务、GUI 与设置页（内测） | 0.16.2 |
+| [open-pencil](https://openpencil.dev) | AI 原生开源设计编辑器 — 兼容 .fig、.pen 与 .sketch 文件，内置 AI 绘图、MCP/CLI 自动化与实时协作 | 0.19.0 |
 | [penna](https://github.com/storyAura/Penna) | Penna 羽毛笔 — 面向文生图正面提示词的桌面创作工作台，支持 Agent 协同写词、区域控制、漫画分镜、本地反推与 ComfyUI 出图 | 1.0.5 |
 | [plinth](https://plinthwrite.com) | 本地优先的 Markdown 写作应用 — 纯 Rust 构建、无 WebView，实时所见即所得与源码模式 | 0.1.3 |
 | [pulse](https://github.com/jimmgreen/pulse) | 现代 Windows 文件管理器 — 多窗格工作区、索引与拼音搜索、丰富预览、标签和批量重命名 | 1.0.64 |
