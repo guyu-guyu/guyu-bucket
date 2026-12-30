@@ -1,0 +1,16 @@
+README.md
+  h_d9088715075e51 48
+bucket/open-pencil.json
+  h_d9088715075e51 1-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "205c1a9aa3100ecaad59e1d96cdeba4ac5950328",
+  "prompts": {},
+  "humans": {
+    "h_d9088715075e51": {
+      "author": "leijieliu <leijieliu@tencent.com>"
+    }
+  }
+}
