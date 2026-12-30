@@ -1,5 +1,5 @@
 {
-    "version": "6.4.1",
+    "version": "6.5.1",
     "description": "一站式弹幕追番平台 — 找番、追番、看番，支持 Bangumi 云收藏同步、离线缓存、BitTorrent 与弹幕云过滤",
     "homepage": "https://animeko.org",
     "license": "AGPL-3.0-only",
@@ -9,13 +9,13 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1-windows-x86_64.zip",
-            "hash": "57620c8a1690141214771b5502eda77be44ef98dee4983a6d505e053275cc9f4",
+            "url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-windows-x86_64.zip",
+            "hash": "730935526412d66d53bab7b35978287ed8e19e5c65753c4747a3647a5a2c329b",
             "extract_dir": "Ani"
         },
         "arm64": {
-            "url": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1-windows-aarch64.zip",
-            "hash": "5e01b8d6a28355482b3e7e77b5567eec768bf2e06beea5d2d25546a877bcca88",
+            "url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-windows-aarch64.zip",
+            "hash": "2e2d76bced43491e424c405ce65e6fdcd890694ca23859d52286f27962ad5d4c",
             "extract_dir": "Ani"
         }
     },
